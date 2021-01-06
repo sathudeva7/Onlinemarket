@@ -20,10 +20,8 @@
     "react-scripts": "3.4.1"
   },
   "scripts": {
-    "start": "nodemon --watch backend --exec babel-node backend/server.js"
-  
+    "start": "node init && nodemon --watch backend --exec babel-node backend/server.js"
   },
-  
   "eslintConfig": {
     "extends": "react-app"
   },
